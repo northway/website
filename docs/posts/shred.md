@@ -1,9 +1,18 @@
 ---
 icon: lucide/shredder
 
+date:
+  created: 2026-03-02
+
+authors:
+  - northway
+
 tags:
   - linux
   - shred
+  - cli
+  - security
+  - data-erasure
 ---
 
 # Shred
@@ -11,6 +20,8 @@ tags:
 Overwrite the specified FILE(s) repeatedly, in order to make it harder for even very expensive hardware probing to recover the data.
 
 https://linux.die.net/man/1/shred
+
+<!-- more -->
 
 ## Fill up a file with zeros
 

@@ -1,10 +1,17 @@
 ---
 icon: lucide/timer
 
+date:
+  created: 2026-03-03
+
+authors:
+  - northway
+
 tags:
   - linux
   - systemd
   - timer
+  - scheduling
 ---
 
 # Systemd Timer
@@ -12,6 +19,8 @@ tags:
 Timer unit configuration
 
 A [systemd timer](https://man7.org/linux/man-pages/man5/systemd.timer.5.html) requires two unit files: a `.service` file that defines what to run, and a `.timer` file that defines when to run it.
+
+<!-- more -->
 
 Let's create the two files:
 

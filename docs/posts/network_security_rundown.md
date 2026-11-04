@@ -1,10 +1,19 @@
 ---
 # icon: simple/deutschetelekom
 
+date:
+  created: 2026-03-10
+
+authors:
+  - northway
+
 tags:
-  - T Cloud Public
-  - Security
-  - Network
+  - t-cloud-public
+  - cloud
+  - security
+  - network
+  - firewall
+  - waf
 ---
 
 # Network Security Rundown
@@ -23,6 +32,8 @@ tags:
 ## What To Use When, Where and Why?
 
 In a recent conversation with a customer, We've realized that for those who are newcomers into T Cloud Public, some of the security services in the portfolio could be somewhat confusing. For this reason, We've created this short security rundown article in order to clarify which one you should use and where.
+
+<!-- more -->
 
 ### Security Group
 

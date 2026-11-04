@@ -7,7 +7,7 @@ This is my personal website that I've created for myself. It's a collection of c
 ### Serve
 
 ```bash
-zensical serve --dev-addr 10.1.0.2:8000
+zensical serve --dev-addr 127.0.0.1:8000
 ```
 
 ### Upgrade

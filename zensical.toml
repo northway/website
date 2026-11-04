@@ -17,7 +17,7 @@ site_name = "Northway"
 # meaningful description of the site content for use by search engines.
 #
 # Read more: https://zensical.org/docs/setup/basics/#site_description
-site_description = "A new project generated from the default template project."
+site_description = "Northway's personal website about technology and everything else that I find interesting."
 
 # The site_author attribute. This is used in the HTML head element.
 #
@@ -63,7 +63,7 @@ repo_url = "https://github.com/northway/website"
 #
 # Read more: https://zensical.org/docs/customization/#additional-css
 #
-extra_css = ["stylesheets/extra.css"]
+extra_css = ["stylesheets/fonts.css", "stylesheets/extra.css"]
 
 # With the `extra_javascript` option you can add your own JavaScript to your
 # project to customize the behavior according to your needs.
@@ -115,6 +115,13 @@ extra_css = ["stylesheets/extra.css"]
 # - https://zensical.org/docs/setup/language/
 #
 language = "en"
+
+# Do not load fonts from Google Fonts. Inter and JetBrains Mono are self-hosted
+# through stylesheets/fonts.css, as the privacy policy names no third party
+# other than GitHub.
+#
+# Read more: https://zensical.org/docs/setup/fonts/
+font = false
 
 # Zensical provides a number of feature toggles that change the behavior
 # of the documentation site.
@@ -302,6 +309,23 @@ toggle.name = "Switch to light mode"
 [project.theme.icon]
 logo = "lucide/notepad-text"
 # repo = "lucide/smile"
+
+# ----------------------------------------------------------------------------
+# Blog, tag and redirect plugins. Redirects keep the pre-blog URLs working.
+# ----------------------------------------------------------------------------
+[project.plugins.blog]
+blog_dir = "."
+post_url_format = "{slug}"
+pagination_per_page = 5
+
+[project.plugins.tags]
+
+[project.plugins.redirects.redirect_maps]
+"linux/screen.md" = "posts/screen.md"
+"linux/shred.md" = "posts/shred.md"
+"linux/systemd_timer.md" = "posts/systemd_timer.md"
+"linux/ufw.md" = "posts/ufw.md"
+"t-cloud-public/network_security_rundown.md" = "posts/network_security_rundown.md"
 
 # ----------------------------------------------------------------------------
 # The "extra" section contains miscellaneous settings.

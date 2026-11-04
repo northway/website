@@ -1,10 +1,18 @@
 ---
 icon: lucide/brick-wall-shield
 
+date:
+  created: 2026-03-04
+
+authors:
+  - northway
+
 tags:
   - linux
   - firewall
   - ufw
+  - ubuntu
+  - security
 ---
 
 # UFW
@@ -14,6 +22,8 @@ UFW - Uncomplicated Firewall
 The default firewall configuration tool for Ubuntu is ufw. Developed to ease iptables firewall configuration, ufw provides a user friendly way to create an IPv4 or IPv6 host-based firewall. By default UFW is disabled.
 
 <https://help.ubuntu.com/community/UFW>
+
+<!-- more -->
 
 ## Status
 
