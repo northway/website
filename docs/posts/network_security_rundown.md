@@ -1,6 +1,8 @@
 ---
 # icon: simple/deutschetelekom
 
+description: Which network security service to use in T Cloud Public, where and why.
+
 date:
   created: 2026-03-10
 

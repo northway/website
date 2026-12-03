@@ -328,6 +328,31 @@ pagination_per_page = 5
 "t-cloud-public/network_security_rundown.md" = "posts/network_security_rundown.md"
 
 # ----------------------------------------------------------------------------
+# Privacy plugin. Downloads external assets at build time and serves them from
+# this site, so that pages load nothing from other hosts.
+# ----------------------------------------------------------------------------
+[project.plugins.privacy]
+
+# ----------------------------------------------------------------------------
+# RSS plugin. The feeds list blog posts only, and take their dates from the
+# frontmatter. A post without date.updated falls back to its last Git commit,
+# so CI must check out the full history (fetch-depth: 0).
+# ----------------------------------------------------------------------------
+[project.plugins.rss]
+match_path = "posts/.*"
+
+[project.plugins.rss.date_from_meta]
+as_creation = "date.created"
+as_update = "date.updated"
+datetime_format = "%Y-%m-%d"
+
+[project.plugins.rss.feeds_filenames]
+rss_created = "feed.xml"
+rss_updated = "feed_updated.xml"
+json_created = "feed.json"
+json_updated = "feed_updated.json"
+
+# ----------------------------------------------------------------------------
 # The "extra" section contains miscellaneous settings.
 # ----------------------------------------------------------------------------
 [[project.extra.social]]
@@ -341,6 +366,11 @@ link = "https://github.com/northway"
 [[project.extra.social]]
 icon = "fontawesome/brands/gitlab"
 link = "https://gitlab.com/northway"
+
+[[project.extra.social]]
+icon = "fontawesome/solid/square-rss"
+link = "/rss/"
+name = "RSS"
 
 [project.extra.tags]
 HTML5 = "html5"

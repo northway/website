@@ -1,6 +1,8 @@
 ---
 icon: lucide/screen-share
 
+description: How to install GNU Screen on Linux, and how to create, list and reattach to terminal sessions.
+
 date:
   created: 2026-03-01
 

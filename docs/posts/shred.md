@@ -1,6 +1,8 @@
 ---
 icon: lucide/shredder
 
+description: How to use the Linux shred command to overwrite and delete files, so that their data is harder to recover.
+
 date:
   created: 2026-03-02
 

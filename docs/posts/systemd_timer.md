@@ -1,6 +1,8 @@
 ---
 icon: lucide/timer
 
+description: How to run a command on a schedule in Linux with a systemd timer and service file.
+
 date:
   created: 2026-03-03
 

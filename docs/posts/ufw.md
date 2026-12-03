@@ -1,6 +1,8 @@
 ---
 icon: lucide/brick-wall-shield
 
+description: Common UFW firewall commands for Ubuntu, including status, default rules, and allowing or denying services.
+
 date:
   created: 2026-03-04
 
